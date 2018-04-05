@@ -1,8 +1,8 @@
 **Número da _Sprint_**: 1
 
-**Data de Início**: 29/03/2018
+**Data de Início**: 03/04/2018
 
-**Data de Término**: 12/04/2018
+**Data de Término**: 17/04/2018
 
 **Duração**: Duas Semanas
 
@@ -18,10 +18,10 @@
 -------
 
 ## 1. Papéis
-
+Coach: Thiago Nogueira Freire
 
 ## 2. Pareamento
-
+![](https://raw.githubusercontent.com/wiki/RadarParlamentar2018-1/radar/images/MES.png)
 
 ## 3. Priorização
 
