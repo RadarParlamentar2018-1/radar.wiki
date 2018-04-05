@@ -18,7 +18,7 @@
 -------
 
 ## 1. Papéis
-Coach: Thiago Nogueira Freire
+Coach: Thiago Nogueira
 
 ## 2. Pareamento
 ![](https://raw.githubusercontent.com/wiki/RadarParlamentar2018-1/radar/images/MES.png)
