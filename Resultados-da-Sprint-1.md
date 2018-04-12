@@ -7,9 +7,9 @@
 
 **<a href="https://github.com/radar-parlamentar/radar/issues/377">#377</a>** - Fazer plenária funcionar para a Câmara dos Deputados :x:
 
-**<a href="https://github.com/radar-parlamentar/radar/issues/450">#450</a>** - Atualizar lista de partidos :exclamation: ([Pull Request](https://github.com/radar-parlamentar/radar/pull/459))
+**<a href="https://github.com/radar-parlamentar/radar/issues/450">#450</a>** - Atualizar lista de partidos :exclamation: ([Pull request](https://github.com/radar-parlamentar/radar/pull/459))
 
-**<a href="https://github.com/radar-parlamentar/radar/issues/417">#417</a>** - Atualização automática de dados do Senado :exclamation: ([Pull Request](https://github.com/radar-parlamentar/radar/pull/460))
+**<a href="https://github.com/radar-parlamentar/radar/issues/417">#417</a>** - Atualização automática de dados do Senado :exclamation: ([Pull request](https://github.com/radar-parlamentar/radar/pull/460))
 
 **<a href="https://github.com/radar-parlamentar/radar/issues/451">#451</a>** - Radar na academia :heavy_check_mark: ([Pull request](https://github.com/radar-parlamentar/radar/pull/456))
 
