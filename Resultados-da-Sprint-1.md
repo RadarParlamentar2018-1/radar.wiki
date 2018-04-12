@@ -4,3 +4,15 @@
 <p align="justify"> As histórias desta <i>sprint</i> foram em sua maioria entregue, as histórias algumas mais superficias, deram ao time de MES um entendimento maior sobre o contexto do projeto Radar e como se dá o seu funcionamento. Abaixo está todas as histórias e o status das mesmas </p>
 
 ## 2 Histórias da _Sprint_
+
+**<a href="https://github.com/radar-parlamentar/radar/issues/377">#377</a>** - Fazer plenária funcionar para a Câmara dos Deputados :x:
+
+**<a href="https://github.com/radar-parlamentar/radar/issues/450">#450</a>** - Atualizar lista de partidos :heavy_check_mark:
+
+**<a href="https://github.com/radar-parlamentar/radar/issues/417">#417</a>** - Atualização automática de dados do Senado :heavy_check_mark:
+
+**<a href="https://github.com/radar-parlamentar/radar/issues/451">#451</a>** - Radar na academia :heavy_check_mark:
+
+**<a href="https://github.com/radar-parlamentar/radar/issues/452">#452</a>** - Exibir a porcentagem da variância explicada pelas duas dimensões do mapa de votações :heavy_check_mark:
+
+**<a href="https://github.com/radar-parlamentar/radar/issues/449">#449</a>** - Melhorar a qualidade da busca por palavras-chaves :x:
