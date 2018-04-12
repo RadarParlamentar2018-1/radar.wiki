@@ -1,1 +1,6 @@
-Em construção
+## 1 Retrospectiva da _Sprint_
+<p align="justify"> Nesta sprint o time encontrou dificuldades iniciais relacionadas ao ambiente de desenvolviment, pois há um banco de dados que demora de duas a quatro horas para ser populado e o container docker do banco de dados ficar disponível. Um aspecto que se mostrou muito interessante foi a comunicação do time de desenvolvimento da matéria de MES e o time de desenvolvedores do Projeto Radar. A comunicação se deu através das próprias issues e se mostrou muito eficiente. O time de desenvolvimento do Rada respondeu todos os questionamentos muito rápido e instruiu bem o que deveria ser feito.</p>
+
+<p align="justify"> As histórias desta <i>sprint</i> foram em sua maioria entregue, as histórias algumas mais superficias, deram ao time de MES um entendimento maior sobre o contexto do projeto Radar e como se dá o seu funcionamento. Abaixo está todas as histórias e o status das mesmas </p>
+
+## 2 Histórias da _Sprint_
