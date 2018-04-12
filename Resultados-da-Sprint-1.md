@@ -7,12 +7,12 @@
 
 **<a href="https://github.com/radar-parlamentar/radar/issues/377">#377</a>** - Fazer plenária funcionar para a Câmara dos Deputados :x:
 
-**<a href="https://github.com/radar-parlamentar/radar/issues/450">#450</a>** - Atualizar lista de partidos :heavy_check_mark:
+**<a href="https://github.com/radar-parlamentar/radar/issues/450">#450</a>** - Atualizar lista de partidos :exclamation: ([Pull Request](https://github.com/radar-parlamentar/radar/pull/459))
 
-**<a href="https://github.com/radar-parlamentar/radar/issues/417">#417</a>** - Atualização automática de dados do Senado :heavy_check_mark:
+**<a href="https://github.com/radar-parlamentar/radar/issues/417">#417</a>** - Atualização automática de dados do Senado :exclamation: ([Pull Request](https://github.com/radar-parlamentar/radar/pull/460))
 
-**<a href="https://github.com/radar-parlamentar/radar/issues/451">#451</a>** - Radar na academia :heavy_check_mark:
+**<a href="https://github.com/radar-parlamentar/radar/issues/451">#451</a>** - Radar na academia :heavy_check_mark: ([Pull request](https://github.com/radar-parlamentar/radar/pull/456))
 
-**<a href="https://github.com/radar-parlamentar/radar/issues/452">#452</a>** - Exibir a porcentagem da variância explicada pelas duas dimensões do mapa de votações :heavy_check_mark:
+**<a href="https://github.com/radar-parlamentar/radar/issues/452">#452</a>** - Exibir a porcentagem da variância explicada pelas duas dimensões do mapa de votações :x:
 
 **<a href="https://github.com/radar-parlamentar/radar/issues/449">#449</a>** - Melhorar a qualidade da busca por palavras-chaves :x:
