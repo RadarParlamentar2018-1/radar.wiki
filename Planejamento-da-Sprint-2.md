@@ -25,7 +25,7 @@ Coach: Thiago Nogueira
 
 ## 3. Priorização
 
-<p align="justify"> Algumas histórinas não foram concluídas <i>sprint</i> passada e por isso ficaram de dívida para serem resolvidas na <i>sprint</i> 2. Algumas novas histórias foram alocadas para serem resolvidas pelo time de desenvolvimento de MES. As Issues foram escolhidas de acordo com a necessidade que a equipe do Radar demonstrou na última <i>sprint</i>./p>
+<p align="justify"> Algumas histórinas não foram concluídas <i>sprint</i> passada e por isso ficaram de dívida para serem resolvidas na <i>sprint</i> 2. Algumas novas histórias foram alocadas para serem resolvidas pelo time de desenvolvimento de MES. As Issues foram escolhidas de acordo com a necessidade que a equipe do Radar demonstrou na última <i>sprint</i>.</p>
 
 ## 4. Histórias da _Sprint_
 
