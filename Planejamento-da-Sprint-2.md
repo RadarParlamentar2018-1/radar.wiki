@@ -29,6 +29,9 @@ Coach: Thiago Nogueira
 
 ## 4. Histórias da _Sprint_
 
+
+**<a href="https://github.com/radar-parlamentar/radar/issues/436">#436</a>** - URL da Análise Temática por Gênero
+
 **<a href="https://github.com/radar-parlamentar/radar/issues/448">#448</a>** - Automatizar build do Dockerfilebase
 
 **<a href="https://github.com/radar-parlamentar/radar/issues/449">#449</a>** - Melhorar a qualidade da busca por palavras-chaves
