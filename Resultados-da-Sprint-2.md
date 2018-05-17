@@ -9,7 +9,7 @@
 
 **<a href="https://github.com/radar-parlamentar/radar/issues/458">#458</a>** - Colocar "chamada" para o artigo da Leviathan na home page :exclamation:
 
-**<a href="https://github.com/radar-parlamentar/radar/issues/436">#436</a>** - URL da Análise Temática por Gênero :exclamation: 
+**<a href="https://github.com/radar-parlamentar/radar/issues/436">#436</a>** - URL da Análise Temática por Gênero :heavy_check_mark: ([Pull request](https://github.com/radar-parlamentar/radar/pull/461))
 
 **<a href="https://github.com/radar-parlamentar/radar/issues/448">#448</a>** - Automatizar build do Dockerfilebase :x:
 
