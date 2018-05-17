@@ -21,7 +21,7 @@
 Coach: Thiago Nogueira
 
 ## 2. Pareamento
-![](https://raw.githubusercontent.com/wiki/RadarParlamentar2018-1/radar/images/sprint2.png)
+![](https://raw.githubusercontent.com/wiki/RadarParlamentar2018-1/radar/images/sprint3.png)
 
 ## 3. Priorização
 
