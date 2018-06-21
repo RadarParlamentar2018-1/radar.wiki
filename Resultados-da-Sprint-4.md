@@ -6,7 +6,7 @@ Algumas técnicas não foram aplicadas devido ao fato da arquitetura do projeto 
 
 Segue a lista dos módulos refatorados, em relação a aplicação de técnicas do CLEAN CODE:
 
-[cron.jobs ]https://github.com/RadarParlamentar2018-1/radar/issues/1)
+[cron.jobs](https://github.com/RadarParlamentar2018-1/radar/issues/1)
 [analises.analise](https://github.com/RadarParlamentar2018-1/radar/issues/2)
 [importadores.sen](https://github.com/RadarParlamentar2018-1/radar/issues/3)
 [exportadores.exportador_csv_r](https://github.com/RadarParlamentar2018-1/radar/issues/4)
