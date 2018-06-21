@@ -26,3 +26,4 @@ Em relação a aplicação do SOLID, segue o link dos commits:
 * [SRP na classe Camaraws](https://github.com/RadarParlamentar2018-1/radar/commit/4e254861786ffddf6ac2fbbad19f4bc1cd7ecac7)
 * [OCP nos exportadores CSV](https://github.com/RadarParlamentar2018-1/radar/commit/3a071a4f0447a1fa22eeb7d5f5f56c328211909e)
 * [SRP em chefes executivos](https://github.com/RadarParlamentar2018-1/radar/commit/1eb0c366c1e03d832b00daec1b6d930635379e09)
+* [SRP na classe XmlCMSP](https://github.com/RadarParlamentar2018-1/radar/commit/56033a5d576593d400e2fa906f520e1073dc98ee)
